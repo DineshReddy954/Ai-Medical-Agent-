@@ -1,0 +1,6 @@
+{
+  "name": "Vesper Clinical — AI Medical Voice Agents",
+  "description": "24/7 conversational AI medical voice agents for symptom triage, appointment booking, real-time clinical transcription, error detection, sentiment monitoring, and summarized SOAP notes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
